@@ -14,19 +14,19 @@ Her research interests mainly lie in affective computing, computational paraling
 
 # Highlights
 * 07/2026: A paper accepted at MLSP 2026.
-* 06/2026: Two papers (1 long paper + 1 short paper) accepted at INTERSPEECH 2026.
+* 06/2026: Two papers (1 long paper + 1 short paper) accepted at Interspeech 2026.
 * 05/2026: Invited as Publicity Chair at the <a href="https://adc-conference.github.io/2026/" target="_blank">Australasian Database Conference (ADC) 2026</a>.
 * 05/2026: Nominated and Selected for the **IJCAI 2026 Early Career Spotlight**! I will be giving an invited talk in IJCAI at Bremen, Germany (August 15–21, 2026). This honor recognizes highly promising researchers in the AI community.
 * 03/2026: **Best Presentation Award**, Free Rein · Global Youth AI Forum (CUHK-SZ). Selected from ~100 invited young scholars from top-tier global institutions for excellence in research communication.
 * 2026: **Multimodal Hate Speech Detection**. New research accepted at LREC 2026.
 * 2025: **High-Impact Journal Publications in AI Safety and Health**. New papers in IEEE Transactions on Affective Computing (TAFFC) on sparse adversarial attacks (STAA-Net), IEEE/ACM TASLP on depression detection, and ACM TIST on machine unlearning.
-* 2025: **INTERSPEECH & EMBC**. Contributions to Silent Speech Interfaces and Emotion Recognition accepted at leading speech and bio-engineering venues.
+* 2025: **Interspeech & EMBC**. Contributions to Silent Speech Interfaces and Emotion Recognition accepted at leading speech and bio-engineering venues.
 * 2024: **State-of-the-Art Survey**. My comprehensive review of Heart Sound Analysis was published in IEEE Computational Intelligence Magazine.
 * 2023–2024: Continued publications in leading AI venues including ICASSP, IJCNN, and EUSIPCO.
 
 
 # Ongoing Activities
-* Special Session: "<a href="https://interspeech2027-hardening-speech.github.io" target="_blank">Hardening Speech Foundation Models and Voice Agents: Safety, Security, Privacy, and Provenance</a>", INTERSPEECH 2027.
+* Special Session: "<a href="https://interspeech2027-hardening-speech.github.io" target="_blank">Hardening Speech Foundation Models and Voice Agents: Safety, Security, Privacy, and Provenance</a>", Interspeech 2027.
 * Special Session: "Emotion-Aware Intelligence: Better Perception, Understanding, and Interaction", ICASSP 2027.
 
 

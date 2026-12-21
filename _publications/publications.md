@@ -25,7 +25,7 @@ Please see the full list of her publications <a href="https://zhaoren91.github.i
 
 * Z. Ren, K. Qian, T. Schultz, and B. W. Schuller, “An overview of the ICASSP special session on AI security and privacy in speech and audio processing,” in ACM Multimedia Asia workshop, (Tainan, Taiwan), 2023
 
-* Z. Ren, J. Han, N. Cummins, and B. Schuller, “Enhancing transferability of black-box adversarial attacks via lifelong learning for speech emotion recognition models,” in Proc. INTERSPEECH, (Shanghai, China), pp. 496–500, 2020
+* Z. Ren, J. Han, N. Cummins, and B. Schuller, “Enhancing transferability of black-box adversarial attacks via lifelong learning for speech emotion recognition models,” in Proc. Interspeech, (Shanghai, China), pp. 496–500, 2020
 
 * Z. Ren, A. Baird, J. Han, Z. Zhang, and B. Schuller, “Generating and protecting against adversarial attacks for deep speech-based emotion recognition models,” in Proc. ICASSP, (Barcelona, Spain), pp. 7184–7188, 2020 [<a href="https://github.com/EIHW/Adversarial_Attacks_for_SER" target="_blank">code</a>]
 
@@ -36,7 +36,7 @@ Please see the full list of her publications <a href="https://zhaoren91.github.i
 
 **Research on speech emotion recognition and mental healthcare (e.g., depression), especially focused on lightweight models.**
 
-* Y. Chang, Z. Ren, Z. Zhao, T. T. Nguyen, K. Qian, T. Schultz, and B. W. Schuller, “Breaking resource barriers in speech emotion recognition via data distillation,” in Proc. INTERSPEECH, (Rotterdam, The Netherlands), pp. 141–145, 2025
+* Y. Chang, Z. Ren, Z. Zhao, T. T. Nguyen, K. Qian, T. Schultz, and B. W. Schuller, “Breaking resource barriers in speech emotion recognition via data distillation,” in Proc. Interspeech, (Rotterdam, The Netherlands), pp. 141–145, 2025
 
 * Z. Ren, T. T. Nguyen, Y. Chang, and B. W. Schuller, “Fast yet effective speech emotion recognition with self-distillation,” in Proc. ICASSP, (Rhodes, Greece), 2023
 
@@ -55,7 +55,7 @@ Please see the full list of her publications <a href="https://zhaoren91.github.i
 
 * S. Pistrosch, K. Avramidis, Z. Ren, T. Feng, J. Lee, M. Gonzalez-Machorro, A. Batliner, T. Schultz, S. Narayanan, and B. W. Schuller, “Affect decoding in phonated and silent speech production from surface EMG,” arXiv preprint arXiv:2603.11715, 2026 (Pre-print)
 
-* K. Scheck, T. Dombeck, Z. Ren, P. Wu, M. Wand, and T. Schultz, “DiffMV-ETS: Diffusion-based multi-voice electromyography-to-speech conversion using speaker-independent speech training targets,” in Proc. INTERSPEECH, (Rotterdam, The Netherlands), pp. 5573–5577, 2025
+* K. Scheck, T. Dombeck, Z. Ren, P. Wu, M. Wand, and T. Schultz, “DiffMV-ETS: Diffusion-based multi-voice electromyography-to-speech conversion using speaker-independent speech training targets,” in Proc. Interspeech, (Rotterdam, The Netherlands), pp. 5573–5577, 2025
 
 * Z. Ren, K. Scheck, Q. Hou, S. v. Gogh, M. Wand, and T. Schultz, “Diff-ETS: Learning a diffusion probabilistic model for electromyography-to-speech conversion,” in Proc. EMBC, (Orlando, FL), pp. 1–4, 2024
 
@@ -83,7 +83,7 @@ Please see the full list of her publications <a href="https://zhaoren91.github.i
 
 * F. Dong, K. Qian, Z. Ren, A. Baird, X. Li, Z. Dai, B. Dong, F. Metze, Y. Yamamoto, and B. Schuller, “Machine listening for heart status monitoring: Introducing and benchmarking HSS – the heart sounds Shenzhen corpus,” IEEE Journal of Biomedical and Health Informatics, vol. 24, pp. 2082–2092, Nov. 2019
 
-* B. Schuller, S. Steidl, A. Batliner, P. Marschik, H. Baumeister, F. Dong, S. Hantke, F. Pokorny, E.-M. Rathner, K. Bartl-Pokorny, C. Einspieler, D. Zhang, A. Baird, S. Amiriparian, K. Qian, Z. Ren, M. Schmitt, P. Tzirakis, and S. Zafeiriou, “The INTERSPEECH 2018 computational paralinguistics challenge: Atypical & self-assessed affect, crying & heart beats,” in Proc. INTERSPEECH, (Hyderbad, India), pp. 122–126, 2018
+* B. Schuller, S. Steidl, A. Batliner, P. Marschik, H. Baumeister, F. Dong, S. Hantke, F. Pokorny, E.-M. Rathner, K. Bartl-Pokorny, C. Einspieler, D. Zhang, A. Baird, S. Amiriparian, K. Qian, Z. Ren, M. Schmitt, P. Tzirakis, and S. Zafeiriou, “The Interspeech 2018 computational paralinguistics challenge: Atypical & self-assessed affect, crying & heart beats,” in Proc. Interspeech, (Hyderbad, India), pp. 122–126, 2018
 
 ## Acoustic Representation Learning
 

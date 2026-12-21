@@ -38,7 +38,7 @@ author_profile: true
 # Program Committees
 * Program committee member of the Australasian Database Conference, 2024.
 * Program committee member of the 39th AAAI Conference on Artificial Intelligence, 2025.
-* Program committee member of the INTERSPEECH, 2024.
+* Program committee member of the Interspeech, 2024.
 * Program committee member of the IEEE International Workshop on MultiMedia Signal Processing (MMSP), 2023. 
 * Program committee member of the 26th ACM International Conference on Multimodal Interaction (ICMI), 2024.
 * Program committee member of the 12th International Conference on Affective Computing & Intelligent Interaction (ACII), 2024.
