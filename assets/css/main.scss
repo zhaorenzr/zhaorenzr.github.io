@@ -42,37 +42,39 @@
     "vendor/font-awesome/brands"
 ;
 
-/* Main text: smaller and darker */
-body {
-  font-size: 15px;
-  color: #222222;
+/* Main text */
+html body {
+  font-size: 15px !important;
+  color: #222222 !important;
   line-height: 1.6;
 }
 
 /* Main content */
-.page__content {
-  font-size: 15px;
-  color: #222222;
+html body .page__content,
+html body .page__content p,
+html body .page__content li {
+  font-size: 15px !important;
+  color: #222222 !important;
 }
 
 /* Headings */
-.page__content h1 {
-  font-size: 24px;
-  color: #111111;
+html body .page__content h1 {
+  font-size: 24px !important;
+  color: #111111 !important;
 }
 
-.page__content h2 {
-  font-size: 20px;
-  color: #111111;
+html body .page__content h2 {
+  font-size: 20px !important;
+  color: #111111 !important;
 }
 
-.page__content h3 {
-  font-size: 17px;
-  color: #111111;
+html body .page__content h3 {
+  font-size: 17px !important;
+  color: #111111 !important;
 }
 
 /* Secondary text */
-.page__meta,
-.page__date {
-  color: #555555;
+html body .page__meta,
+html body .page__date {
+  color: #555555 !important;
 }
